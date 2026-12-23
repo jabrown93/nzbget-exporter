@@ -1,6 +1,6 @@
 # Static CGO_ENABLED=0 cross-compile on the DHI Go toolchain, scratch runtime,
 # nonroot.
-FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.5-alpine-dev@sha256:046daf4b1e46373cd559078e4836f0b6a250c68a5be5e65913c09956ba128b11 AS builder
+FROM --platform=$BUILDPLATFORM dhi.io/golang:1.27.5-alpine-dev@sha256:8df0d582baf85aeaf6b51a8209d7d9d426ade63b62ca6c17c2ec0a3c1b239f68 AS builder
 
 ARG TARGETOS
 ARG TARGETARCH
